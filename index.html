@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>竹風漁市｜南寮漁港</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Noto Sans TC", Arial, sans-serif;
+  background: #f5f8f7;
+  color: #24343a;
+  line-height: 1.8;
+}
+
+header {
+  background: linear-gradient(135deg, #087e8b, #19a6a0);
+  color: white;
+  text-align: center;
+  padding: 45px 20px 35px;
+}
+
+header .logo {
+  font-size: 56px;
+}
+
+header h1 {
+  font-size: 28px;
+  margin-top: 10px;
+}
+
+header p {
+  font-size: 15px;
+  margin-top: 8px;
+}
+
+nav {
+  background: white;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 12px;
+  box-shadow: 0 2px 8px #00000010;
+}
+
+nav a {
+  color: #087e8b;
+  text-decoration: none;
+  padding: 8px 12px;
+  font-weight: bold;
+}
+
+.hero {
+  background: linear-gradient(135deg, #d5f2ee, #f0f8e9);
+  padding: 55px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 30px;
+  color: #087e8b;
+}
+
+.hero p {
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 22px;
+  padding: 12px 28px;
+  background: #087e8b;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 35px 20px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 26px;
+  color: #087e8b;
+  margin-bottom: 25px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px #00000008;
+  text-align: center;
+}
+
+.card .emoji {
+  font-size: 48px;
+}
+
+.card h3 {
+  color: #087e8b;
+  margin: 10px 0;
+}
+
+.info {
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+  margin-top: 20px;
+}
+
+footer {
+  background: #087e8b;
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+footer a {
+  color: white;
+}
+
+.small {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🐟🌊</div>
+  <h1>竹風漁市</h1>
+  <p>新竹區漁會南寮漁產直銷中心</p>
+  <p>新鮮海味・港灣風情・樂遊南寮</p>
+</header>
+
+<nav>
+  <a href="#about">認識漁市</a>
+  <a href="#market">市場特色</a>
+  <a href="#food">美食餐飲</a>
+  <a href="#visit">旅遊資訊</a>
+  <a href="#social">粉絲專頁</a>
+</nav>
+
+<section class="hero">
+  <h2>來南寮，享受海洋的美好！</h2>
+  <p>
+    漁港風情、海鮮美食、漁產採買<br>
+    感受新竹南寮漁港的熱情與活力
+  </p>
+  <a class="button" href="#market">探索竹風漁市</a>
+</section>
+
+<section class="container" id="about">
+  <h2 class="section-title">認識竹風漁市</h2>
+
+  <div class="info">
+    <p>
+      新竹區漁會南寮漁產直銷中心
+      （竹風漁市）位於新竹南寮漁港，
+      結合漁產直銷、海鮮美食及港區觀光，
+      提供遊客親近海洋、享受海味的
+      休閒體驗。
+    </p>
+  </div>
+</section>
+
+<section class="container" id="market">
+  <h2 class="section-title">市場特色</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="emoji">🐟</div>
+      <h3>新鮮漁產</h3>
+      <p>多樣漁獲、海鮮與漁產品，感受港口海味。</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🦐</div>
+      <h3>海鮮採買</h3>
+      <p>探索海鮮種類，享受漁港採買樂趣。</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🦀</div>
+      <h3>特色商品</h3>
+      <p>海味商品、魚類加工品與多樣特色產品。</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="container" id="food">
+  <h2 class="section-title">美食餐飲</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="emoji">🍤</div>
+      <h3>海鮮料理</h3>
+      <p>享受海鮮料理與港區美食。</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🍲</div>
+      <h3>多樣餐飲</h3>
+      <p>各式餐飲選擇，適合親友聚餐。</p>
+    </div>
+
+    <div class="card">
+      <div class="emoji">🦑</div>
+      <h3>港口海味</h3>
+      <p>來南寮體驗漁港美食文化。</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="container" id="visit">
+  <h2 class="section-title">旅遊資訊</h2>
+
+  <div class="info">
+    <p><strong>📍 地點：</strong>新竹市南寮漁港</p>
+    <p><strong>🏬 名稱：</strong>新竹區漁會南寮漁產直銷中心（竹風漁市）</p>
+    <p><strong>🌊 周邊：</strong>南寮漁港、海岸風景及港區休閒景點</p>
+    <p><strong>📌 到訪提醒：</strong>商品價格請購買前先詢問確認，避免交易糾紛。</p>
+  </div>
+</section>
+
+<section class="container" id="social">
+  <h2 class="section-title">最新消息與粉絲專頁</h2>
+
+  <div class="info" style="text-align:center">
+    <p>歡迎關注竹風漁市粉絲專頁，掌握活動與市場最新資訊。</p>
+
+    <a class="button"
+       href="https://www.facebook.com/"
+       target="_blank">
+       前往 Facebook
+    </a>
+
+    <p class="small" style="margin-top:15px">
+      ※ 正式上線前，將此按鈕連結替換成竹風漁市官方粉絲專頁。
+    </p>
+  </div>
+</section>
+
+<footer>
+  <h3>🐟 竹風漁市</h3>
+  <p>新竹區漁會南寮漁產直銷中心</p>
+  <p class="small">南寮漁港・海洋・美食・休閒</p>
+  <p class="small" style="margin-top:15px">
+    本網站為資訊展示網站
+  </p>
+</footer>
+
+</body>
+</html>
